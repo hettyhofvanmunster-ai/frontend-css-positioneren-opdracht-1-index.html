@@ -1,0 +1,76 @@
+/* Kleuren */
+/* Lichtgrijs: #F7F7F7 */
+/* Donkergrijs: #d3d3d3 */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+article {
+    border-radius: 8px;
+    border: 1px solid #d3d3d3;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+
+    max-width: 500px;
+    overflow: hidden;
+}
+
+article img {
+    width: 100%;
+    display: block;
+    margin-bottom: -4px;
+}
+
+article h1 {
+    font-size: 24px;
+    font-weight: 500;
+
+    padding: 30px;
+    margin: 0;
+}
+.recipe-info {
+    background-color: #F7F7F7;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    padding: 12px 20px;
+}
+
+.recipe-info span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.recipe-info svg {
+    width: 20px;
+    height: 20px;
+}
+article {
+    position: relative;
+}
+
+.favorite-icon {
+    position: absolute;
+
+    top: 20px;
+    right: 20px;
+}
+article {
+    position: relative;
+
+    border-radius: 8px;
+    border: 1px solid #d3d3d3;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+
+    max-width: 500px;
+    overflow: hidden;
+}
