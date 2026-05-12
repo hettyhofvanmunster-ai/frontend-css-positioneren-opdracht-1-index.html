@@ -74,3 +74,7 @@ article {
     max-width: 500px;
     overflow: hidden;
 }
+.recipe-info img {
+    width: 18px;
+    height: 18px;
+}
